@@ -5638,3 +5638,46 @@ a.prototype-link {
     width: 95%;
   }
 }
+
+
+/* Keep the course link as a visible capsule button */
+a.prototype-link.home-button {
+  display: flex;
+  width: min(390px, 88%);
+  min-height: 98px;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 20px;
+  margin-top: 0;
+  background: #319bff;
+  border: 1px solid #003234;
+  border-radius: 9999px;
+  color: #81ffff;
+  text-decoration: none;
+}
+
+a.prototype-link.home-button .text-7 {
+  display: block;
+  font-size: clamp(30px, 3.25vw, 48px);
+  line-height: 1.1;
+  color: #81ffff;
+}
+
+a.prototype-link.home-button:hover {
+  filter: brightness(1.05);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+  a.prototype-link.home-button {
+    min-height: 76px;
+  }
+}
+
+@media (max-width: 480px) {
+  a.prototype-link.home-button {
+    width: 95%;
+    min-height: 66px;
+  }
+}
